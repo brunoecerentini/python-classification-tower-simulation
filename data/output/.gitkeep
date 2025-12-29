@@ -1,0 +1,2 @@
+# This file ensures the output directory exists in git
+# CSV output files are ignored by .gitignore

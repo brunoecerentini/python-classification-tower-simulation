@@ -1,0 +1,12 @@
+# Seed Classification Tower Simulator
+# Python Dependencies
+
+# Core
+pandas>=1.5.0
+
+# OPC-UA Integration (optional - for industrial integration)
+opcua>=0.98.0
+
+# Windows-specific (optional - for Excel integration)
+pywin32>=305; sys_platform == 'win32'
+
